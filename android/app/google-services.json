@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766540699966",
+    "project_id": "moviehub-4452a",
+    "storage_bucket": "moviehub-4452a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766540699966:android:384909e14cb0afef0fb46f",
+        "android_client_info": {
+          "package_name": "com.example.moviehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRHXfgoGC03wP14tq8NIUGkhiC6V4L1MM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
